@@ -1,11 +1,11 @@
 # Workflow reference
 
 Detailed controls, defaults, file conventions and implementation notes for
-[AA2CG](../README.md), first public beta **0.1.0 beta 1** (`0.1.0b1`).
-Commands below assume the application directory
+[CoarsenMol](../README.md), stable release **1.0.0**.
+Commands below assume the CoarsenMol directory
 (the directory containing `run_gui.py`), not this `docs` directory.
 
-AA2CG is a self-contained desktop interface for the coarse-grained
+CoarsenMol is a self-contained desktop interface for the coarse-grained
 force-field workflow in this repository. The GUI bundles its own copy of the
 molecular species viewer, OpenMSCG wrapper, table postprocessor, LAMMPS generator,
 per-system Optuna corrector, and multi-system merger. It does not import code
@@ -415,7 +415,7 @@ to a working 3.7 environment. They contain no pip/PyPI dependency step.
 
 `pyproject.toml` retains local packaging metadata, but no longer asks pip to
 install runtime dependencies or OpenMSCG. The Conda environment files declare
-the installation dependencies; the application does not restrict how existing
+the installation dependencies; CoarsenMol does not restrict how existing
 dependencies were installed. Running from source requires no package installation.
 
 LAMMPS and an MPI launcher
@@ -426,7 +426,7 @@ default is:
 mpiexec -np 16 lmp -in input.data
 ```
 
-## Using the application
+## Using CoarsenMol
 
 ### Welcome and guided introduction
 
@@ -558,7 +558,7 @@ generated stages to pending but retains mapping rules and configuration.
 cover referenced inputs and managed system/merge folders, not unrelated root
 files, other archives, environments, caches or locks. Links/junctions encountered
 in selected data are rejected, not followed. Custom scripts may need additional
-external dependencies beyond the application's linked inputs.
+external dependencies beyond CoarsenMol's linked inputs.
 
 Extract the ZIP into a separate folder and open `openmscg-project.json` normally.
 `EXPORT-README.md` explains the preset; `export-manifest.json` records SHA-256

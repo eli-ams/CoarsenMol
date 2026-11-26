@@ -6,9 +6,9 @@ requires = [
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "aa2cg"
-version = "0.1.0b1"
-description = "AA2CG: a visual workflow for mapping, fitting, optimizing and validating coarse-grained force fields."
+name = "coarsenmol"
+version = "1.0.0"
+description = "CoarsenMol: a visual workflow for mapping, fitting, optimizing and validating coarse-grained force fields."
 readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.7"
@@ -18,13 +18,14 @@ requires-python = ">=3.7"
 dependencies = []
 
 [project.scripts]
+coarsenmol = "openmscg_gui.app:main"
+# Retain existing commands as compatibility aliases.
 aa2cg = "openmscg_gui.app:main"
-# Retain the existing command as a compatibility alias.
 openmscg-gui = "openmscg_gui.app:main"
 
 [project.urls]
-Repository = "https://github.com/eli-ams/aa2cg"
-Issues = "https://github.com/eli-ams/aa2cg/issues"
+Repository = "https://github.com/eli-ams/CoarsenMol"
+Issues = "https://github.com/eli-ams/CoarsenMol/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

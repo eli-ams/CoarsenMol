@@ -14,7 +14,7 @@ users with existing local inputs can continue.
 
 Do not place a project JSON, saved bead rules, fitted tables or trial results in
 this input archive. Those belong in a separate completed-reference download.
-No large input files need to be bundled with the application.
+No large input files need to be bundled with CoarsenMol.
 
 The welcome dialog offers **New project**, **Open project**, and **Follow the
 tutorial**. **Help → Squalane tutorial…** reopens the manual guide. It is a

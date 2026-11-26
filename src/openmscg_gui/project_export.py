@@ -127,8 +127,8 @@ def _walk_files(root, cancelled):
 
 
 def _versions():
-    # Preserve the legacy key for consumers of existing export manifests.
-    result = {'aa2cg': __version__, 'openmscg-gui': __version__,
+    # Preserve legacy keys for consumers of existing export manifests.
+    result = {'coarsenmol': __version__, 'aa2cg': __version__, 'openmscg-gui': __version__,
               'python': sys.version, 'platform': sys.platform}
     try:
         try:

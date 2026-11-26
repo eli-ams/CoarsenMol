@@ -224,7 +224,7 @@ def infer_structure_from_trajectory(
     type_ids = {key: index for index, key in enumerate(type_keys, start=1)}
 
     lines = [
-        "LAMMPS structure inferred by AA2CG from trajectory positions",
+        "LAMMPS structure inferred by CoarsenMol from trajectory positions",
         "",
         f"{len(atoms)} atoms",
         f"{len(inferred_bonds)} bonds",

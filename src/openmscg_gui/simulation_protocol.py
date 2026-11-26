@@ -1,4 +1,4 @@
-"""Validated, display-independent protocol for Workbench-generated trial inputs."""
+"""Validated, display-independent protocol for CoarsenMol trial inputs."""
 from __future__ import annotations
 
 import math
@@ -147,7 +147,7 @@ def _tokens(text):
 
 def read_protocol(text):
     """Read only the generated literal protocol; custom scripts remain opt-in untouched."""
-    error = ('This input is not a supported Workbench simulation protocol. '
+    error = ('This input is not a supported CoarsenMol simulation protocol. '
              'Keep “Use source input” or regenerate the LAMMPS setup before customizing.')
     if text.count(SMOKE_MARKER) != 1:
         raise ValueError(error)

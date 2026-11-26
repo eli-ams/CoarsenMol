@@ -108,7 +108,7 @@ class MoleculeCanvas(QtWidgets.QWidget):
         self.show_h = False
         self.show_carbon_dots = False
         self.united_atom_requested = False
-        # Workbench canvases visualize imported topology. Only the standalone
+        # CoarsenMol canvases visualize imported topology. Only the standalone
         # legacy editor explicitly opts into molecular editing at construction.
         self._editing_enabled = bool(editable)
         self.read_only = not self._editing_enabled

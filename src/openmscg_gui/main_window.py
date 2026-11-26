@@ -2217,7 +2217,7 @@ class MainWindow(QtWidgets.QMainWindow):
             answer = QtWidgets.QMessageBox.question(
                 self,
                 "Stage still running",
-                "Cancel the running stage and close the application?",
+                "Cancel the running stage and close CoarsenMol?",
             )
             if answer != QtWidgets.QMessageBox.StandardButton.Yes:
                 event.ignore()

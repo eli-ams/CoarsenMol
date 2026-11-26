@@ -1,8 +1,12 @@
-# AA2CG
+# CoarsenMol
+
+**Stable release 1.0.0.** [Release notes](CHANGELOG.md) ·
+[GitHub](https://github.com/eli-ams/CoarsenMol) ·
+[Issues](https://github.com/eli-ams/CoarsenMol/issues)
 
 **Create your own coarse-grained force fields from LAMMPS trajectories—all in one application.**
 
-AA2CG is a desktop application for building, optimizing and
+CoarsenMol is a desktop application for building, optimizing and
 evaluating coarse-grained (CG) force fields from atomistic simulations. Import
 your LAMMPS structure and trajectories, define bead types and mapping rules,
 fit the interactions, generate simulation inputs, and optimize the model against
@@ -18,13 +22,13 @@ choosing a mapping, fitting interactions, preparing tables, running simulations
 and evaluating the result. Moving between separate tools and scripts can make
 that workflow difficult to learn and maintain.
 
-The workbench brings these tasks together in a guided, visual workflow. Automatic
+CoarsenMol brings these tasks together in a guided, visual workflow. Automatic
 species detection and configurable defaults handle much of the setup, while
 mapping rules, fitting parameters, table processing and optimization objectives
 remain under your control. Projects keep those decisions and their results
 together, so you can return to a model and continue developing it.
 
-The application uses [OpenMSCG](https://github.com/uchicago-voth/OpenMSCG) for its
+CoarsenMol uses [OpenMSCG](https://github.com/uchicago-voth/OpenMSCG) for its
 coarse-graining backend, LAMMPS for simulations and Optuna for property-based
 optimization. Generated mappings, interaction tables and simulation inputs are
 accessible outside the GUI, providing a foundation for extending the workflow
@@ -59,13 +63,13 @@ For the standard workflow, provide:
 
 Coordinates alone are not enough for force matching. Atom IDs and atom counts
 must agree between the structure and trajectory. Use consistent units: generated
-LAMMPS simulations use `units real`; the application is not a general-purpose
+LAMMPS simulations use `units real`; CoarsenMol is not a general-purpose
 unit or trajectory-format converter.
 
 If a structure file is unavailable, an explicit connectivity-inference option
 can help prepare one from a compatible dump. Inferred bonds must be reviewed;
 they are not equivalent to a supplied, verified topology. See the
-[workflow reference](docs/workflow-reference.md#using-the-application) for details.
+[workflow reference](docs/workflow-reference.md#using-coarsenmol) for details.
 
 ## Workflow
 
@@ -165,7 +169,7 @@ merging at least two optimized systems, with optional further optimization.
 
 ## Installation
 
-Download the source and open a terminal in the application directory containing
+Download the source and open a terminal in the CoarsenMol directory containing
 `run_gui.py`, `pyproject.toml` and the environment files.
 
 ### Linux — full workflow
@@ -198,7 +202,7 @@ OpenMSCG**. Use it to inspect compatible inputs/results and work with the
 interface; use a configured Linux environment for the OpenMSCG-backed workflow.
 
 Conda is an installation route, not a runtime requirement. A compatible existing
-Python environment can launch `python run_gui.py` directly. The application does
+Python environment can launch `python run_gui.py` directly. CoarsenMol does
 not install dependencies automatically, and `pip install .` alone does not
 provision the runtime dependencies.
 
@@ -212,7 +216,7 @@ lmp -in input.data
 ```
 
 An MPI example is `mpiexec -np 16 lmp -in input.data`; adjust the executable and
-process count to your installation. The application's mapping/fitting worker
+process count to your installation. CoarsenMol's mapping/fitting worker
 count and LAMMPS's MPI process count are separate settings.
 
 ## First project
@@ -302,7 +306,7 @@ links/junctions inside managed data are rejected rather than followed.
 Raw fits, processing settings and generated LAMMPS files remain inspectable, so
 the workflow can be extended without treating the GUI as a closed system.
 
-The application lives in `src/openmscg_gui/`; scientific stages are under
+CoarsenMol lives in `src/openmscg_gui/`; scientific stages are under
 `backend/`. It does not require the sibling development folders in this
 repository. Researchers can build on the existing mapping, fitting, simulation
 and analysis components to introduce additional methods while retaining the
@@ -315,7 +319,7 @@ Matplotlib and ModernGL. Please credit the underlying software and methods used
 in your research, including the
 [OpenMSCG project and its publication](https://github.com/uchicago-voth/OpenMSCG).
 
-AA2CG is licensed under the **GNU General Public License v3.0
+CoarsenMol is licensed under the **GNU General Public License v3.0
 (GPL-3.0-only)**. See [LICENSE](LICENSE) for the full terms.
 
 The software is provided without warranty, as described in the license.
@@ -323,7 +327,7 @@ Third-party components retain their respective copyright notices and licenses.
 
 ## How to cite
 
-If you use AA2CG in your research, please cite **both papers below**
+If you use CoarsenMol in your research, please cite **both papers below**
 to acknowledge the force-field work and the OpenMSCG backend.
 
 ### Force-field methodology
@@ -371,6 +375,6 @@ to acknowledge the force-field work and the OpenMSCG backend.
 }
 ```
 
-Please also report the version of the workbench used and cite LAMMPS and other
+Please also report the version of CoarsenMol used and cite LAMMPS and other
 underlying software or methods relevant to your calculations. Citation is
 requested as scholarly acknowledgment, not as an additional license condition.

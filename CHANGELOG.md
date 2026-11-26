@@ -1,11 +1,17 @@
 # Release notes
 
-## 0.1.0 beta 1 — first public beta
+## 1.0.0 — stable release
 
-- GitHub tag: `v0.1.0-beta.1`
-- Python package version: `0.1.0b1`
-- GitHub release title: **AA2CG 0.1.0 — Public beta 1**
-- Publish as a **pre-release**.
+- GitHub tag: `v.1.0.0`
+- Python package version: `1.0.0`
+- GitHub release title: **CoarsenMol 1.0.0**
+- Release status: **stable**.
+
+### Identity
+
+- Renamed the application and package to CoarsenMol.
+- Added the `coarsenmol` launch command; existing launch commands remain available.
+- Existing project files and saved settings remain compatible.
 
 ### Included
 
@@ -23,7 +29,7 @@
   environment provides the interface and previews without OpenMSCG.
 - LAMMPS must be installed separately for smoke testing and refinement simulations.
 - The Squalane tutorial input-download link is not yet configured.
-- This is a public testing release. Check installation and scientific results for
-  your system; a completed workflow alone does not establish force-field quality.
+- Check installation and scientific results for your system; a completed workflow
+  alone does not establish force-field quality.
 
 See [README.md](README.md) for installation, workflow, licensing and citations.
