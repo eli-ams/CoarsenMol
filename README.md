@@ -2,7 +2,7 @@
 
 **Stable release 1.0.0.** [Release notes](CHANGELOG.md) ·
 [GitHub](https://github.com/eli-ams/CoarsenMol) ·
-[Issues](https://github.com/eli-ams/CoarsenMol/issues)
+[Issues](https://github.com/eli-ams/CoarsenMol/issues) ·
 [Access CoarsenMol on 4TU.ResearchData](https://data.4tu.nl/datasets/33fda5c3-3d1e-4d33-8b49-25d24a6648b9).
 
 **Create your own coarse-grained force fields from LAMMPS trajectories—all in one application.**
